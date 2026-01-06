@@ -1,4 +1,3 @@
-
 ## Overview
 
 DriveDAO is a decentralized autonomous organization (DAO) smart contract designed to manage collective freight earnings for truck drivers. This system enables truck drivers to pool their resources, collectively manage freight earnings, vote on key decisions, and fairly distribute profits among members.
